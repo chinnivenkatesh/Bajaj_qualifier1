@@ -1,0 +1,9 @@
+app:
+  candidate:
+    name: "chinni venkateswarlu"
+    regNo: "22BCE3360"
+    email: "chinnivenkateswarlu28@gmail.com"
+
+endpoints:
+  base: "https://bfhldevapigw.healthrx.co.in"
+  generate: "/hiring/generateWebhook/JAVA"

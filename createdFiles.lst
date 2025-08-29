@@ -1,0 +1,8 @@
+com\example\bajajfinal\config\WebClientConfig.class
+com\example\bajajfinal\dto\GenerateWebhookResponse.class
+com\example\bajajfinal\config\CandidateProperties.class
+com\example\bajajfinal\dto\GenerateWebhookRequest.class
+com\example\bajajfinal\StartupRunner$FinalQueryRequest.class
+com\example\bajajfinal\StartupRunner.class
+com\example\bajajfinal\config\EndpointProperties.class
+com\example\bajajfinal\BajajFinalApplication.class
